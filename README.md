@@ -58,11 +58,6 @@ http://localhost:5000
 
 `Cannot GET /` on port 5000 is normal because that port is only for API routes.
 
-
-## Image setup note
-The included `server/init.sql` already contains the final image URL mapping. Running `init.sql` on a fresh `amazon_clone` database is enough. A standalone `image_fix.sql` is also included at the project root and in `server/` if you ever need to re-apply image URLs without resetting the database.
-
-
 ## Deployment environment variables
 
 ### Frontend (Vercel)
