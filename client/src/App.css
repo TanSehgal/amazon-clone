@@ -1,0 +1,54 @@
+/* MOBILE RESPONSIVE FIX */
+* { box-sizing: border-box; }
+img { max-width: 100%; display: block; }
+body { margin: 0; overflow-x: hidden; }
+
+/* Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .products-grid { grid-template-columns: 1fr; }
+}
+
+/* Product page */
+.product-detail {
+  display: flex;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .product-detail {
+    flex-direction: column;
+  }
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+}
+
+/* Buttons */
+button {
+  min-height: 42px;
+}
+
+@media (max-width: 480px) {
+  button {
+    width: 100%;
+  }
+}
