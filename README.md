@@ -1,6 +1,8 @@
 # Amazon Clone
 
 A full-stack Amazon-style e-commerce demo built with React, Express, and MySQL.
+Deployed on Vercel + Render + Railway 
+https://amazon-clone-six-lime.vercel.app/
 
 ## Tech stack
 - Frontend: React + Vite
